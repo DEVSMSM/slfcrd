@@ -46,21 +46,21 @@ client.login(process.env.DISCORD_TOKEN);
 
 ## 📖 Documentation
 
-For detailed guides and API references, check out the documentation:
+For detailed guides and API references, check out the documentation on GitHub:
 
-- [**Client**](docs/Client.md): Main client class, options, and properties.
-- [**Message**](docs/Message.md): Advanced message manipulation and interaction.
-- [**VoiceManager**](docs/VoiceManager.md): Guild and DM voice connections and audio playback.
-- [**GuildManager**](docs/GuildManager.md): Server management and bypass features.
-- [**Events**](docs/events.md): Comprehensive list of all emitted events.
+- [**Client**](https://github.com/DEVSMSM/slfcrd/blob/main/docs/Client.md): Main client class, options, and properties.
+- [**Message**](https://github.com/DEVSMSM/slfcrd/blob/main/docs/Message.md): Advanced message manipulation and interaction.
+- [**VoiceManager**](https://github.com/DEVSMSM/slfcrd/blob/main/docs/VoiceManager.md): Guild and DM voice connections and audio playback.
+- [**GuildManager**](https://github.com/DEVSMSM/slfcrd/blob/main/docs/GuildManager.md): Server management and bypass features.
+- [**Events**](https://github.com/DEVSMSM/slfcrd/blob/main/docs/events.md): Comprehensive list of all emitted events.
 
 ## 🌟 Examples
 
-Explore the `examples/` directory for ready-to-use scripts:
-- `basic.js`: Simple ping-pong example.
-- `voice.js`: Guild voice connection with audio playback and queue.
-- `call.js`: DM voice call and streaming.
-- `enhanced_features.js`: Demonstration of reactions, pinning, and threads.
+Ready-to-use scripts available in the [GitHub Repository](https://github.com/DEVSMSM/slfcrd/tree/main/examples):
+- [basic.js](https://github.com/DEVSMSM/slfcrd/blob/main/examples/basic.js): Simple ping-pong example.
+- [voice.js](https://github.com/DEVSMSM/slfcrd/blob/main/examples/voice.js): Guild voice connection with audio playback and queue.
+- [call.js](https://github.com/DEVSMSM/slfcrd/blob/main/examples/call.js): DM voice call and streaming.
+- [enhanced_features.js](https://github.com/DEVSMSM/slfcrd/blob/main/examples/enhanced_features.js): Demonstration of reactions, pinning, and threads.
 
 ## ⚠️ Important Notes
 
