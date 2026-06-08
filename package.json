@@ -1,0 +1,32 @@
+{
+  "name": "slfcrd",
+  "version": "1.0.1",
+  "description": "A modern, lightweight Discord selfbot library based on native fetch.",
+  "main": "src/index.js",
+  "types": "typings/index.d.ts",
+  "scripts": {
+    "test": "node examples/basic.js"
+  },
+  "keywords": [
+    "discord",
+    "selfbot",
+    "discord.js",
+    "slfcrd"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.19.2",
+    "@snazzah/davey": "^0.1.11",
+    "ffmpeg-static": "^5.3.0",
+    "libsodium-wrappers": "^0.8.4",
+    "prism-media": "^1.3.5",
+    "sodium-native": "^5.1.0",
+    "tweetnacl": "^1.0.3",
+    "ws": "^8.21.0"
+  },
+  "engines": {
+    "node": ">18.0.0"
+  }
+}

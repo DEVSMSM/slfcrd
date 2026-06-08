@@ -1,0 +1,10 @@
+.gitignore
+.npmignore
+.gemini/
+# Large example assets
+examples/*.mp3
+# Development files
+plans/
+*.md
+!README.md
+!docs/*.md
