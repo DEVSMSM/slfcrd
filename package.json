@@ -1,6 +1,6 @@
 {
   "name": "slfcrd",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A modern, lightweight Discord selfbot library based on native fetch.",
   "main": "src/index.js",
   "types": "typings/index.d.ts",
